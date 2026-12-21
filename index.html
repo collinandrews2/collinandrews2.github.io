@@ -533,9 +533,12 @@
         padding: 3.5rem 0 2.5rem;
       }
     }
+      .skip-link { position: fixed; top: 0; left: 1rem; z-index: 9999; padding: 1rem; background: white; color: #102040; transform: translateY(-150%); }
+    .skip-link:focus { transform: translateY(0); outline: 3px solid #265cff; }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="bg-grid"></div>
 
   <header>
@@ -553,7 +556,7 @@
     </div>
   </header>
 
-  <main class="container">
+  <main class="container" id="main-content" tabindex="-1">
     <section class="hero">
       <div>
         <div class="status-pill">
